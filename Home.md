@@ -4,5 +4,5 @@ Here i go:
 - [CAACs ib Blue](https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue)
 - [Moves in Blue](https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue)
 - [The Blue Connection](https://github.com/kunstmusik/blue/wiki/The-Blue-Connection)
-
+- [The Blue Connection revisited](https://github.com/kunstmusik/blue/wiki/The-Blue-Connection-revisited)
 personal [website](http://members.home.nl/mag.knevel/) with some Csound stuff
