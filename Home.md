@@ -2,7 +2,7 @@ This page i like to use to point to other articles i wrote, most of them are to 
 Here i go:
 - [ImagePlayer](https://github.com/kunstmusik/blue/wiki/A-Blue-instrument:-ImagePlayer)
 - [CAACs ib Blue](https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue)
-- [Moves in Blue](https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue)
+- [Moves in Blue](https://github.com/kunstmusik/blue/wiki/Moves-in-Blue)
 - [The Blue Connection](https://github.com/kunstmusik/blue/wiki/The-Blue-Connection)
 - [The Blue Connection revisited](https://github.com/kunstmusik/blue/wiki/The-Blue-Connection-revisited)
 
